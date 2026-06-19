@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body { 
+    height: 100vh; display: flex; justify-content: center; 
+    align-items: center; background: #e0e5ec; /* Cor base do Neumorphism */
+}
+
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    width: 80%; padding: 20px 40px; border-radius: 50px;
+    background: #e0e5ec;
+    /* O segredo do Neumorphism: sombras duplas */
+    box-shadow: 9px 9px 16px rgb(163,177,198,0.6), 
+                -9px -9px 16px rgba(255,255,255, 0.5);
+}
+
+.logo { font-weight: 700; color: #4d5d7a; font-size: 22px; }
+
+.menu { display: flex; list-style: none; }
+
+.menu li a {
+    text-decoration: none; color: #4d5d7a; padding: 10px 20px;
+    border-radius: 20px; transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.menu li a:hover {
+    box-shadow: inset 6px 6px 10px rgb(163,177,198,0.6), 
+                inset -6px -6px 10px rgba(255,255,255, 0.5);
+}
